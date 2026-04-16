@@ -9,8 +9,7 @@ dist/
 web-build/
 expo-env.d.ts
 
-# Native
-.kotlin/
+# Native build outputs (but keep prebuild configs)
 *.orig.*
 *.jks
 *.p8
@@ -38,6 +37,9 @@ yarn-error.*
 
 app-example
 
-# generated native folders
-/ios
-/android
+# generated native folders - COMMENTED OUT to allow lock files
+# /ios
+# /android
+
+# Keep package-lock.json (don't ignore it)
+# package-lock.json is not listed here, so it will be included
